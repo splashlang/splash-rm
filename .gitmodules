@@ -1,0 +1,18 @@
+[submodule "bmm/languages/org.splashform/amm"]
+	path = bmm/languages/org.splashform/amm
+	url = git@github.com:splashlang/splash-rm-amm.git
+[submodule "bmm/languages/org.splashform/bmm"]
+	path = bmm/languages/org.splashform/bmm
+	url = git@github.com:splashlang/splash-rm-bmm.git
+[submodule "bmm/infostructure/org.splashform"]
+	path = bmm/infostructure/org.splashform
+	url = git@github.com:splashlang/splash-rm-infostructure.git
+[submodule "bmm/representation/org.splashform"]
+	path = bmm/representation/org.splashform
+	url = git@github.com:splashlang/splash-rm-representation.git
+[submodule "bmm/foundation/org.splashform"]
+	path = bmm/foundation/org.splashform
+	url = git@github.com:splashlang/splash-rm-foundation.git
+[submodule "bmm/domain-healthcare/org.splashform"]
+	path = bmm/domain-healthcare/org.splashform
+	url = git@github.com:splashlang/splash-rm-domain-healthcare.git

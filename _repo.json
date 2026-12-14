@@ -1,0 +1,7 @@
+{
+    "issuer": "SPLASH",
+    "name": "RM",
+    "description": "SPLASH Reference Model",
+    "issuer_uri": "http://splashform.org",
+    "release": "0.8.5"
+}
