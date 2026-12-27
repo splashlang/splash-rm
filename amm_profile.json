@@ -1,0 +1,52 @@
+{
+    "profile_name": "SPLASH",
+    "terminology_profile": {
+        "terminology_issuer": "openehr",
+        "code_sets_issuer": "openehr"
+    },
+    "locatable_class": "Locatable",
+    "data_value_class": "Data_value",
+    "info_item_class": "Info_node",
+    "rm_primitive_type_equivalences": {
+        "Octet": "Integer",
+        "Decimal": "Real",
+        "Integer64": "Integer"
+    },
+    "aom_rm_type_substitutions": {
+        "Date": "String",
+        "Date_time": "String",
+        "Time": "String",
+        "Duration": "String",
+        "Terminology_code": "Terminology_term",
+        "Integer": "Real",
+        "Real": "Decimal"
+    },
+    "aom_lifecycle_mappings": {
+        "AuthorDraft": "unmanaged",
+        "Draft": "in_development",
+        "TeamReview": "in_development",
+        "Team Review": "in_development",
+        "ReviewSuspended": "in_development",
+        "Review Suspended": "in_development",
+        "Reassess": "published",
+        "Published": "published",
+        "Rejected": "rejected"
+    },
+    "rm_short_names": {
+        "Info_node": "Inode",
+        "Info_item": "Item",
+        "Entity_ref": "Eref",
+        "Statement_ref": "Sref",
+        "Section": "Sect",
+        "Order": "Ord",
+        "Observation": "Obs",
+        "Action": "Act",
+        "Admin_statement": "Adm",
+        "Evaluation": "Eval",
+        "Measurement": "Meas",
+        "Questionnaire_response": "Que",
+        "Sample": "Smpl",
+        "Score": "Sco",
+        "Time_series_measurement": "Tser"
+    }
+}
