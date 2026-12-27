@@ -16,3 +16,6 @@
 [submodule "bmm/domain-healthcare/org.splashform"]
 	path = bmm/domain-healthcare/org.splashform
 	url = git@github.com:splashlang/splash-rm-domain-healthcare.git
+[submodule "bmm/languages/org.splashform/wp"]
+	path = bmm/languages/org.splashform/wp
+	url = git@github.com:splashlang/splash-rm-wp.git
