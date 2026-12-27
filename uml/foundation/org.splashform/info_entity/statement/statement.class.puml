@@ -125,9 +125,6 @@ abstract class Sample [[bmm:foundation.info_entity.statement/Sample]] {
         time : Date_time
         items : List<Info_node>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
@@ -166,9 +163,6 @@ class Order_state_transition [[bmm:foundation.info_entity.statement/Order_state_
         careflow_step :? Terminology_term
         reason :? List<Text>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 

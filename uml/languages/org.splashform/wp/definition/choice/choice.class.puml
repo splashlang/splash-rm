@@ -73,7 +73,7 @@ class Condition_group [[bmm:languages.wp.definition.choice/Condition_group]] {
 }
 class "languages.wp.definition.context.\nContext_expression<T:Bmm_type>" as Context_expression  [[bmm:languages.wp.definition.context/Context_expression]] #FDFDFD {
 }
-class "languages.wp.definition.\nTask_group" as Task_group  [[bmm:languages.wp.definition/Task_group]] #FDFDFD {
+class "languages.wp.definition.task.\nTask_group" as Task_group  [[bmm:languages.wp.definition.task/Task_group]] #FDFDFD {
 }
 class "languages.wp.definition.event.\nTimer_wait" as Timer_wait  [[bmm:languages.wp.definition.event/Timer_wait]] #FDFDFD {
 }

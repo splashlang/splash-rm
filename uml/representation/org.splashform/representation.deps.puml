@@ -20,7 +20,7 @@ package "representation" as pkg_representation {
 pkg_representation_data_marking ..> pkg_representation_data_structures : 4 use
 pkg_representation_data_marking ..> pkg_representation_data_types : 1 use
 pkg_representation_data_marking ..> pkg_representation_identifiers : 2 use
-pkg_representation_data_structures ..> pkg_representation_data_marking : 1 is_a, 4 use
+pkg_representation_data_structures ..> pkg_representation_data_marking : 1 is_a, 3 use
 pkg_representation_data_structures ..> pkg_representation_data_types : 3 use
 pkg_representation_data_structures ..> pkg_representation_identifiers : 2 use
 pkg_representation_identifiers ..> pkg_representation_data_marking : 1 use

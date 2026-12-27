@@ -55,6 +55,12 @@ package wp.definition.context {
 package wp.definition.event {
 }
 
+package wp.definition.task {
+}
+
+package wp.definition.task_action {
+}
+
 package wp.history {
 }
 

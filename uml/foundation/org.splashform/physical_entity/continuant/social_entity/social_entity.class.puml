@@ -63,9 +63,6 @@ class Social_entity_relationship [[bmm:foundation.physical_entity.continuant.soc
         target : Object_ref<Agent>
         time_validity :? Timing
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
@@ -73,9 +70,6 @@ class Accountability [[bmm:foundation.physical_entity.continuant.social_entity/A
         .. attributes ..
         description : List<Info_item>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
@@ -88,9 +82,6 @@ class Persona [[bmm:foundation.physical_entity.continuant.social_entity/Persona]
 class Social_entity_relationship_group [[bmm:foundation.physical_entity.continuant.social_entity/Social_entity_relationship_group]] {
         .. attributes ..
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 

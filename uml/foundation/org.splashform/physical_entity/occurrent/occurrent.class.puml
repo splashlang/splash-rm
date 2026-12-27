@@ -73,9 +73,6 @@ abstract class Participation [[bmm:foundation.physical_entity.occurrent/Particip
         interaction_mode : Terminology_term «openehr.Participation_mode»
         description : List<Info_item>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 abstract class "foundation.physical_entity.\nPhysical_entity" as Physical_entity  [[bmm:foundation.physical_entity/Physical_entity]] #FDFDFD {

@@ -9,6 +9,10 @@ package "definition" as pkg_languages_wp_definition {
   }
   package "event" as pkg_languages_wp_definition_event {
   }
+  package "task" as pkg_languages_wp_definition_task {
+  }
+  package "task_action" as pkg_languages_wp_definition_task_action {
+  }
 }
 package "foundation.info_entity.history" as pkg_foundation_info_entity_history #FDFDFD {
 }
@@ -25,21 +29,27 @@ package "languages.wp.definitions" as pkg_languages_wp_definitions #FDFDFD {
 package "languages.wp.history" as pkg_languages_wp_history #FDFDFD {
 }
 
-pkg_languages_wp_definition ..> pkg_foundation_info_entity_history : 2 is_a
-pkg_languages_wp_definition ..> pkg_foundation_info_entity_statement : 3 use
-pkg_languages_wp_definition ..> pkg_foundation_physical_entity_continuant_social_entity : 3 use
-pkg_languages_wp_definition ..> pkg_infostructure_resource : 1 is_a
-pkg_languages_wp_definition ..> pkg_languages_bmm_type : 3 use
-pkg_languages_wp_definition ..> pkg_languages_wp_definition_context : 4 use
-pkg_languages_wp_definition ..> pkg_languages_wp_definition_event : 7 use
-pkg_languages_wp_definition ..> pkg_languages_wp_definitions : 3 use
-pkg_languages_wp_definition ..> pkg_languages_wp_history : 1 use
 pkg_languages_wp_definition_choice ..> pkg_languages_bmm_type : 1 use
-pkg_languages_wp_definition_choice ..> pkg_languages_wp_definition : 2 is_a
 pkg_languages_wp_definition_choice ..> pkg_languages_wp_definition_context : 3 use
 pkg_languages_wp_definition_choice ..> pkg_languages_wp_definition_event : 1 use
+pkg_languages_wp_definition_choice ..> pkg_languages_wp_definition_task : 2 is_a
 pkg_languages_wp_definition_context ..> pkg_languages_bmm_type : 1 use
 pkg_languages_wp_definition_context ..> pkg_languages_wp_definitions : 1 use
 pkg_languages_wp_definition_event ..> pkg_languages_wp_definition_context : 1 use
 pkg_languages_wp_definition_event ..> pkg_languages_wp_definitions : 6 use
+pkg_languages_wp_definition_task ..> pkg_foundation_info_entity_history : 2 is_a
+pkg_languages_wp_definition_task ..> pkg_foundation_info_entity_statement : 1 use
+pkg_languages_wp_definition_task ..> pkg_foundation_physical_entity_continuant_social_entity : 1 use
+pkg_languages_wp_definition_task ..> pkg_infostructure_resource : 1 is_a
+pkg_languages_wp_definition_task ..> pkg_languages_bmm_type : 3 use
+pkg_languages_wp_definition_task ..> pkg_languages_wp_definition_context : 3 use
+pkg_languages_wp_definition_task ..> pkg_languages_wp_definition_event : 7 use
+pkg_languages_wp_definition_task ..> pkg_languages_wp_definition_task_action : 2 use
+pkg_languages_wp_definition_task ..> pkg_languages_wp_definitions : 2 use
+pkg_languages_wp_definition_task ..> pkg_languages_wp_history : 1 use
+pkg_languages_wp_definition_task_action ..> pkg_foundation_info_entity_statement : 2 use
+pkg_languages_wp_definition_task_action ..> pkg_foundation_physical_entity_continuant_social_entity : 2 use
+pkg_languages_wp_definition_task_action ..> pkg_languages_wp_definition_context : 1 use
+pkg_languages_wp_definition_task_action ..> pkg_languages_wp_definition_task : 1 use
+pkg_languages_wp_definition_task_action ..> pkg_languages_wp_definitions : 1 use
 @enduml

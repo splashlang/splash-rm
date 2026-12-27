@@ -34,9 +34,6 @@ class Ehr [[bmm:domain-healthcare.patient_data.ehr/Ehr]] {
         ehr_status : Object_ref<Ehr_status>
         ehr_access : Object_ref<Ehr_access>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
@@ -50,9 +47,6 @@ class Ehr_status [[bmm:domain-healthcare.patient_data.ehr/Ehr_status]] {
         is_modifiable : Boolean
         other_details :? List<Info_item>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
@@ -61,9 +55,6 @@ class Folder [[bmm:domain-healthcare.patient_data.ehr/Folder]] {
         items :? List<Object_ref<Composition>>
         details :? List<Info_item>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
@@ -78,9 +69,6 @@ class Versioned_ehr_access [[bmm:domain-healthcare.patient_data.ehr/Versioned_eh
 
 class Ehr_access [[bmm:domain-healthcare.patient_data.ehr/Ehr_access]] {
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 abstract class "representation.data_marking.\nLocatable" as Locatable  [[bmm:representation.data_marking/Locatable]] #FDFDFD {

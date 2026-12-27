@@ -31,9 +31,6 @@ abstract class Info_item [[bmm:representation.data_structures/Info_item]] {
         null_flavor :? Terminology_term «splashlang.NullFlavor»
         null_reason :? Text
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 

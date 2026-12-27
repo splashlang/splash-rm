@@ -14,9 +14,6 @@ class Source_data_provenance [[bmm:representation.data_marking/Source_data_prove
 
 abstract class Pathable [[bmm:representation.data_marking/Pathable]] {
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         has_parent: Boolean
 }
 

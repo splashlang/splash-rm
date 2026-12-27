@@ -11,9 +11,6 @@ abstract class Physical_entity [[bmm:foundation.physical_entity/Physical_entity]
         items : List<Info_item>
         kind_ref :? Entity_ref<Physical_entity>
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 abstract class "representation.data_marking.\nLocatable" as Locatable  [[bmm:representation.data_marking/Locatable]] #FDFDFD {

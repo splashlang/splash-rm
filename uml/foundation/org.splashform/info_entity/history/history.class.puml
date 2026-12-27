@@ -32,17 +32,11 @@ class Composition [[bmm:foundation.info_entity.history/Composition]] {
         uid : Uuid
         language : Terminology_code «iso.iso_639-1»
         territory : Terminology_code «iso.iso_3166-1-alpha2»
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 
 abstract class Content_item [[bmm:foundation.info_entity.history/Content_item]] {
         .. infrastructure ..
-        items_at_path(a_path: String): List<Pathable>
-        has_path(a_path: String): Boolean
-        has_item_at_path(a_path: String): Boolean
         parent : Locatable
 }
 abstract class "representation.data_marking.\nLocatable" as Locatable  [[bmm:representation.data_marking/Locatable]] #FDFDFD {

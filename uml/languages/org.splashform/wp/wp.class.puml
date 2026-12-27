@@ -16,6 +16,12 @@ package definition.context {
 package definition.event {
 }
 
+package definition.task {
+}
+
+package definition.task_action {
+}
+
 package history {
 }
 @enduml
