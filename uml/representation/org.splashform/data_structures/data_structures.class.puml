@@ -28,7 +28,7 @@ abstract class Info_item [[bmm:representation.data_structures/Info_item]] {
         relation : Terminology_term
         .. access ..
         value : Data_value
-        null_flavor :? Terminology_term «splashlang.NullFlavor»
+        null_flavor :? Terminology_term «splash.null_flavour»
         null_reason :? Text
         .. infrastructure ..
         parent : Locatable

@@ -28,7 +28,7 @@ abstract class Geographical_site [[bmm:domain-healthcare.physical_entity.continu
 
 class Artifact [[bmm:domain-healthcare.physical_entity.continuant.material_entity/Artifact]] {
         .. attributes ..
-        function : Terminology_term «splashlang.artifact_function»
+        function : Terminology_term «splash.artifact_function»
 }
 class "foundation.physical_entity.continuant.material_entity.\nObject" as Object  [[bmm:foundation.physical_entity.continuant.material_entity/Object]] #FDFDFD {
 }

@@ -87,7 +87,7 @@ class Social_entity_relationship_group [[bmm:foundation.physical_entity.continua
 
 abstract class Physical_access [[bmm:foundation.physical_entity.continuant.social_entity/Physical_access]] {
         .. attributes ..
-        purpose : Terminology_code «splash.Business_access_purpose»
+        purpose : Terminology_code «splash.business_access_purpose»
         timing : Timing
         address : Info_node
         latitude : Decimal
@@ -96,7 +96,7 @@ abstract class Physical_access [[bmm:foundation.physical_entity.continuant.socia
 
 abstract class Comms_address [[bmm:foundation.physical_entity.continuant.social_entity/Comms_address]] {
         .. attributes ..
-        protocol : Terminology_code «splash.Comms_protocol»
+        protocol : Terminology_code «splash.comms_protocol»
         platform : String
         address : String
 }
@@ -141,7 +141,7 @@ class Person [[bmm:foundation.physical_entity.continuant.social_entity/Person]] 
 
 abstract class Comms_access [[bmm:foundation.physical_entity.continuant.social_entity/Comms_access]] {
         .. attributes ..
-        purpose : Terminology_code «splash.Business_access_purpose»
+        purpose : Terminology_code «splash.business_access_purpose»
         timing : Timing
 }
 

@@ -159,7 +159,7 @@ class Measured<V:Measurable> [[bmm:representation.data_types.quantity/Measured]]
         .. attributes ..
         value : V:Measurable
         .. runtime ..
-        interpretation :? Coded_text «splashlang.QuantitativeInterpretation»
+        interpretation :? Coded_text «splash.quantitative_interpretation»
         interpretation_guide :? Text
 }
 
@@ -176,7 +176,7 @@ abstract class Ordered_datum [[bmm:representation.data_types.quantity/Ordered_da
 
 class Reference_range<V:Measurable> [[bmm:representation.data_types.quantity/Reference_range]] {
         .. attributes ..
-        type : Terminology_term «splashlang.ReferenceRangeMeaning»
+        type : Terminology_term «splash.reference_range_meaning»
         subject_type :? Text
 }
 abstract class "representation.data_types.\nData_value" as Data_value  [[bmm:representation.data_types/Data_value]] #FDFDFD {

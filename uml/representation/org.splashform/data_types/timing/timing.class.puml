@@ -37,7 +37,7 @@ abstract class Occurrence_times_specifier [[bmm:representation.data_types.timing
 
 class Customary_time [[bmm:representation.data_types.timing/Customary_time]] {
         .. attributes ..
-        reference_event : Terminology_term «splash.TimingEvent»
+        reference_event : Terminology_term «splash.timing_event»
         offset :? Duration
 }
 
